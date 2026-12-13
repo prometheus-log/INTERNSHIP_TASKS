@@ -12,6 +12,14 @@ Built for assessment **BE-011 (Backend Development)**. All users and tasks are f
 - Enforces two business rules: a task can have only one owner, and a user can hold only one task at a time.
 - Saves data in a SQLite file, so assignments survive a server restart.
 
+## Live demo
+
+Live URL: **[add your Render link here]**
+
+Open it in a browser to see the welcome message, `/health`, `/users` and `/tasks`. Use curl, Postman or Insomnia for the POST request (see "Try it with curl" below, with the live URL in place of `http://localhost:3000`).
+
+The demo runs on a free host, so two things are expected. The first request after a quiet period can take up to a minute, because the server wakes up. Data also resets when the server restarts, and the sample users and tasks are added again automatically.
+
 ## Setup
 
 Requires Node.js 18 or newer.
@@ -54,6 +62,7 @@ To reset all data: stop the server, delete `task_assignment.db`, then run `node 
 
 | Method | Path | Purpose |
 | --- | --- | --- |
+| GET | `/` | Welcome message and the list of endpoints |
 | GET | `/health` | Check that the server is running |
 | GET | `/users` | List all users |
 | GET | `/tasks` | List all tasks |
