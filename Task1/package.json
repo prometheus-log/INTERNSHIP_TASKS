@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "db":" node db.js",
-    "add_data":"node fictional_data.js",
+    "db": " node db.js",
+    "add_data": "node fictional_data.js",
     "dev": " node index.js ",
     "test": "jest"
   },
