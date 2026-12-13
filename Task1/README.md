@@ -14,7 +14,7 @@ Built for assessment **BE-011 (Backend Development)**. All users and tasks are f
 
 ## Live demo
 
-Live URL: **[add your Render link here]**
+Live URL: **https://internship-tasks-2.onrender.com**
 
 Open it in a browser to see the welcome message, `/health`, `/users` and `/tasks`. Use curl, Postman or Insomnia for the POST request (see "Try it with curl" below, with the live URL in place of `http://localhost:3000`).
 
