@@ -8,6 +8,15 @@ const app = express();
 // Incoming JSON body ko padhne ke liye middleware (req.body isi se milta hai)
 app.use(express.json());
 
+// Home route: live link browser mein kholne par "Cannot GET /" na dikhe,
+// isliye ek chhota welcome message aur endpoints ki list return karte hain.
+app.get("/" , (request,response)=>{
+    response.json({
+        message:"Task Assignment API is running!",
+        endpoints:["GET /health" , "GET /users" , "GET /tasks" , "POST /tasks/:taskID/assign"],
+    });
+});
+
 // Health check: server chal raha hai ya nahi, ye batata hai
 app.get("/health", (request, response) => {
     response.json({ status: "ok" });
